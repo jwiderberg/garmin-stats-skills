@@ -24,7 +24,7 @@ needs and tells you what it's doing as it goes.
 2. Paste this and press Return:
 
    ```
-   curl -fsSL https://raw.githubusercontent.com/jwiderberg/garminkollen/main/install.sh | bash
+   curl -fsSL https://raw.githubusercontent.com/jwiderberg/garmin-stats-skills/main/install.sh | bash
    ```
 
 3. Sign in to Garmin in the window that pops up, and enter the code if Garmin
@@ -146,13 +146,13 @@ To update, run the install line again, which also updates the plugin in Claude
 Code and Codex, and then start a new session. For the Claude app you need to
 upload the new zip. If you'd rather have its plugin updates arrive on their own,
 go to Settings → Plugins → Browse plugins → Add → Add marketplace instead and
-paste `https://github.com/jwiderberg/garminkollen`.
+paste `https://github.com/jwiderberg/garmin-stats-skills`.
 
 To uninstall, run this, and remove the plugin from the Claude app as well if you
 added it there:
 
 ```
-curl -fsSL https://raw.githubusercontent.com/jwiderberg/garminkollen/main/uninstall.sh | bash
+curl -fsSL https://raw.githubusercontent.com/jwiderberg/garmin-stats-skills/main/uninstall.sh | bash
 ```
 
 ## Under the hood
@@ -164,7 +164,7 @@ and `.mcp.json`. If you want to add it to Codex by hand, install the helper firs
 and then run:
 
 ```
-codex plugin marketplace add jwiderberg/garminkollen
+codex plugin marketplace add jwiderberg/garmin-stats-skills
 codex plugin add garmin-stats-skills@garmin-stats-skills
 ```
 

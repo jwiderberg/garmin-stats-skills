@@ -40,7 +40,7 @@ Call `garmin_status`:
   installed on this Mac, or was installed after this session started. If they
   have just installed it, ask them to start a new session. Otherwise, tell them
   to open the Terminal app, paste this and press Return:
-  `curl -fsSL https://raw.githubusercontent.com/jwiderberg/garminkollen/main/install.sh | bash`
+  `curl -fsSL https://raw.githubusercontent.com/jwiderberg/garmin-stats-skills/main/install.sh | bash`
 
 ## Tables (SQLite, dates are `YYYY-MM-DD` local)
 
